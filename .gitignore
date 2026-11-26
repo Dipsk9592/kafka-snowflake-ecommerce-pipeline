@@ -1,0 +1,23 @@
+# Python temporary files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Credentials and private keys
+.env
+.env.*
+*.pem
+*.p8
+*.key
+*.pub
+*.p12
+*.pfx
+
+# Local Snowflake configuration
+.snowflake/
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
